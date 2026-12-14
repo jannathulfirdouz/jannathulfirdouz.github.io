@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Jannathul Firdouz, data and BI analyst in Auckland. Power BI, SQL, Python, Snowflake and AWS projects.">
+<meta name="description" content="Jannathul Firdouz, data and BI analyst in Auckland. Power BI, Microsoft Fabric, SQL, Python, Snowflake and AWS projects.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Jannathul Firdouz | BI and Data Analyst, Auckland">
 <meta property="og:description" content="Power BI, SQL, SAS and Python projects: credit risk, dashboards, data warehousing and reporting.">
@@ -190,7 +190,7 @@
       <div>
         <p class="eyebrow">Data and BI analyst, Auckland</p>
         <h1>Jannathul Firdouz</h1>
-        <p class="lede">Thirteen years of turning sales, purchasing and inventory data into reports that managers act on. Now with a Master of Analytics and a growing set of projects in Power BI, SQL, Python, Snowflake and AWS.</p>
+        <p class="lede">Thirteen years of turning sales, purchasing and inventory data into reports that managers act on. Now with a Master of Analytics and a growing set of projects in Power BI, Microsoft Fabric, SQL, Python, Snowflake and AWS.</p>
         <div class="btns">
           <a class="btn primary" href="https://www.linkedin.com/in/jannathul-firdouz" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="https://github.com/jannathulfirdouz" target="_blank" rel="noopener">GitHub</a>
@@ -230,7 +230,7 @@
         <div class="skill">
           <h3>Data and SQL</h3>
           <p class="what">Getting data into shape and checking it.</p>
-          <div class="chips"><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span><span class="chip">Snowflake</span><span class="chip">BigQuery</span><span class="chip">ETL</span><span class="chip">Data warehousing</span></div>
+          <div class="chips"><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span><span class="chip">Snowflake</span><span class="chip">BigQuery</span><span class="chip">ETL</span><span class="chip">Data warehousing</span><span class="chip">Microsoft Fabric</span><span class="chip">PySpark</span></div>
         </div>
         <div class="skill">
           <h3>Analysis and modelling</h3>
@@ -240,7 +240,7 @@
         <div class="skill">
           <h3>Cloud and automation</h3>
           <p class="what">Making reporting repeatable.</p>
-          <div class="chips"><span class="chip">AWS Bedrock</span><span class="chip">Aurora PostgreSQL</span><span class="chip">Power Automate</span><span class="chip">Power Apps</span></div>
+          <div class="chips"><span class="chip">AWS Bedrock</span><span class="chip">Aurora PostgreSQL</span><span class="chip">Fabric Data Pipelines</span><span class="chip">Power Automate</span><span class="chip">Power Apps</span></div>
         </div>
       </div>
     </section>
@@ -248,6 +248,23 @@
     <section id="projects">
       <div class="sec-head"><h2>Projects</h2><p>Each one with the problem, what I did and what came out of it.</p></div>
       <div class="projects">
+
+        <article class="proj wide">
+          <span class="meta">Microsoft Fabric | PySpark | T-SQL | DAX | Power BI | Dec 2026</span>
+          <h3>Retail Promotion and Customer Analytics</h3>
+          <div class="gallery">
+            <a href="assets/fabric-promotion.png" target="_blank" rel="noopener"><img src="assets/fabric-promotion.png" alt="Promotion effectiveness dashboard: sales lift by department and promotion type" loading="lazy"><span>Promotion effectiveness: lift by department and promotion type</span></a>
+            <a href="assets/fabric-executive.png" target="_blank" rel="noopener"><img src="assets/fabric-executive.png" alt="Executive overview: sales, baskets, monthly trend and departments" loading="lazy"><span>Executive overview: sales, baskets and monthly trend</span></a>
+            <a href="assets/fabric-model.png" target="_blank" rel="noopener"><img src="assets/fabric-model.png" alt="Star schema semantic model with three fact tables and five dimensions" loading="lazy"><span>Star schema semantic model (Direct Lake)</span></a>
+            <a href="assets/fabric-pipeline.png" target="_blank" rel="noopener"><img src="assets/fabric-pipeline.png" alt="Fabric Data Pipeline run with Bronze, Silver and Gold activities succeeded" loading="lazy"><span>Automated Bronze, Silver, Gold pipeline</span></a>
+          </div>
+          <dl>
+            <div><dt>Problem</dt><dd>A grocery retailer could not tell which displays, mailers and campaigns actually drive extra sales, or which customers matter most.</dd></div>
+            <div><dt>What I did</dt><dd>Built an end-to-end Microsoft Fabric solution on 2.6 million transactions and 36.8 million promotion records: Bronze and Silver Lakehouses in PySpark, a Gold star schema in a Fabric Warehouse with T-SQL, a Direct Lake semantic model with 30 DAX measures, a four-page Power BI report, and a Data Pipeline that reloads everything in about 6.5 minutes. Found and fixed a fuel quantity data issue and a DAX filter issue before reporting.</dd></div>
+            <div class="result"><dt>Result</dt><dd>Promotions lift weekly units by 20.4%, and display plus mailer together by 28.4%. Deli and Pastry show no lift, so budget can move to Meat and Produce. The top 20% of households drive 53% of sales.</dd></div>
+          </dl>
+          <div class="foot"><a class="link" href="https://github.com/jannathulfirdouz/fabric-retail-promotion-analytics" target="_blank" rel="noopener">View on GitHub</a><span class="tag">dunnhumby The Complete Journey dataset</span></div>
+        </article>
 
         <article class="proj">
           <span class="meta">Tableau | Auckland Transport open data | Oct 2026</span>
